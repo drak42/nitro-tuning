@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360" font-family="Helvetica,Arial,sans-serif" role="img"><title>Reading the mixture</title><desc>Scale from too rich to too lean with signs and actions</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="860" height="360" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">Reading the mixture</text>
+<rect x="24" y="60" width="264" height="200" rx="8" fill="#bfdbfe" stroke="#64748b" stroke-width="1.5"/>
+<text x="156" y="90" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">Too rich</text>
+<text x="156" y="122" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">Thick smoke, dull response</text>
+<text x="156" y="146" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">Bogs or gurgles</text>
+<text x="156" y="170" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">Low top speed</text>
+<text x="156" y="194" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">May cut out when wet</text>
+<text x="156" y="240" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Close needle 15 degrees</text>
+<rect x="298" y="60" width="264" height="200" rx="8" fill="#bbf7d0" stroke="#64748b" stroke-width="1.5"/>
+<text x="430" y="90" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">Slightly rich: the target</text>
+<text x="430" y="122" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">Light, visible smoke trail</text>
+<text x="430" y="146" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">Clean, smooth pick-up</text>
+<text x="430" y="170" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">Steady idle</text>
+<text x="430" y="194" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">Stable temperature</text>
+<text x="430" y="240" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Leave it alone</text>
+<rect x="572" y="60" width="264" height="200" rx="8" fill="#fecaca" stroke="#64748b" stroke-width="1.5"/>
+<text x="704" y="90" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">Too lean</text>
+<text x="704" y="122" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">Little or no smoke</text>
+<text x="704" y="146" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">Fast, then fades or cuts out</text>
+<text x="704" y="170" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">Hanging or racing idle</text>
+<text x="704" y="194" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">Temperature climbs</text>
+<text x="704" y="240" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Slow down, stop, open needle</text>
+<line x1="40" y1="290" x2="820" y2="290" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<text x="40" y="315" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">Needle open: more fuel, cooler, more oil</text>
+<text x="820" y="315" font-size="13" fill="#1e293b" text-anchor="end" font-weight="400">Needle closed: less fuel, hotter, less oil</text>
+<text x="430" y="342" font-size="14" fill="#b91c1c" text-anchor="middle" font-weight="700">A lean run can ruin an engine in minutes. A rich run only wastes fuel.</text>
+</svg>

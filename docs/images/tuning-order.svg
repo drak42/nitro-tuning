@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470" font-family="Helvetica,Arial,sans-serif" role="img"><title>Tuning order</title><desc>Flow: warm up, high speed, low speed, idle, verify</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="860" height="470" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">Tuning order</text>
+<rect x="24" y="56" width="812" height="50" rx="8" fill="#dbeafe" stroke="#6366f1" stroke-width="1.5"/>
+<text x="44" y="87" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">1  Warm up</text>
+<text x="200" y="87" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">2 to 3 minutes of driving, starting rich</text>
+<line x1="430" y1="106" x2="430" y2="121" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="24" y="122" width="812" height="50" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="44" y="153" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">2  High speed</text>
+<text x="200" y="153" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">Full-throttle passes. Close 15 degrees a time until speed stops rising</text>
+<line x1="430" y1="172" x2="430" y2="187" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="24" y="188" width="812" height="50" rx="8" fill="#dbeafe" stroke="#6366f1" stroke-width="1.5"/>
+<text x="44" y="219" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">3  Back off</text>
+<text x="200" y="219" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">Open the needle slightly to the rich side. Smoke must stay visible</text>
+<line x1="430" y1="238" x2="430" y2="253" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="24" y="254" width="812" height="50" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="44" y="285" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">4  Low speed</text>
+<text x="200" y="285" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">Idle 5 seconds, then full throttle. Smoky bog: close 15. Surge and cut: open 15</text>
+<line x1="430" y1="304" x2="430" y2="319" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="24" y="320" width="812" height="50" rx="8" fill="#dbeafe" stroke="#6366f1" stroke-width="1.5"/>
+<text x="44" y="351" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">5  Idle speed</text>
+<text x="200" y="351" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">Throttle stop screw: lowest steady idle with the clutch released</text>
+<line x1="430" y1="370" x2="430" y2="385" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="24" y="386" width="812" height="50" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="44" y="417" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">6  Verify</text>
+<text x="200" y="417" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">Repeat a full pass. Check smoke and temperature. Write down the settings</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" font-family="Helvetica,Arial,sans-serif" role="img"><title>Break-in: lean down slowly</title><desc>Chart of needle setting reducing over fuel used</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="860" height="330" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">Break-in: lean down slowly</text>
+<line x1="80" y1="270" x2="820" y2="270" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="80" y1="270" x2="80" y2="60" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="305" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">Fuel used</text>
+<text x="92" y="64" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">Needle opening (richer is higher)</text>
+<path d="M90 95 H230 V120 H370 V145 H510 V170 H650 V195 H790" fill="none" stroke="#2563eb" stroke-width="4"/>
+<text x="160" y="232" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Tank 1</text>
+<text x="160" y="250" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="400">Rich, short bursts</text>
+<text x="300" y="232" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Close a little</text>
+<text x="300" y="250" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="400">per tank or stage</text>
+<text x="440" y="232" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Longer runs</text>
+<text x="440" y="250" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="400">smoke visible</text>
+<text x="580" y="232" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">More throttle</text>
+<text x="580" y="250" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="400">brief full bursts</text>
+<text x="720" y="232" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Final tuning</text>
+<text x="720" y="250" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="400">still slightly rich</text>
+<text x="430" y="325" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="400">O.S. 12TG: about 1 litre.   O.S. Speed B21: about 2 litres.   Tamiya FS-15LT: first tank, then 4 to 5 repeats.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" font-family="Helvetica,Arial,sans-serif" role="img"><title>Weather, altitude and fuel: which way to turn</title><desc>Table of condition changes and needle direction</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="860" height="300" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">Weather, altitude and fuel: which way to turn</text>
+<text x="36" y="70" font-size="14" fill="#475569" text-anchor="start" font-weight="700">Change</text>
+<text x="400" y="70" font-size="14" fill="#475569" text-anchor="start" font-weight="700">What happens</text>
+<text x="650" y="70" font-size="14" fill="#475569" text-anchor="start" font-weight="700">Needle</text>
+<rect x="24" y="82" width="812" height="38" rx="6" fill="#fecaca" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="36" y="107" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">Hotter air, more humid or higher altitude</text>
+<text x="400" y="107" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">Less oxygen: runs richer</text>
+<text x="650" y="107" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Close a little (leaner)</text>
+<rect x="24" y="128" width="812" height="38" rx="6" fill="#bfdbfe" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="36" y="153" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">Colder, drier or lower altitude</text>
+<text x="400" y="153" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">More oxygen: runs leaner</text>
+<text x="650" y="153" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Open first (richer)</text>
+<rect x="24" y="174" width="812" height="38" rx="6" fill="#bfdbfe" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="36" y="199" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">More nitro in the fuel</text>
+<text x="400" y="199" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">Needs more fuel for the same air</text>
+<text x="650" y="199" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Open first (richer)</text>
+<rect x="24" y="220" width="812" height="38" rx="6" fill="#fecaca" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="36" y="245" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">Less nitro in the fuel</text>
+<text x="400" y="245" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">Needs less fuel for the same air</text>
+<text x="650" y="245" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Close a little (leaner)</text>
+<text x="430" y="286" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="700">If in doubt, start rich and lean down.</text>
+</svg>
