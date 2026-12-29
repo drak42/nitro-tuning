@@ -1,7 +1,7 @@
 # Break-in
 
 Break-in lets the piston, liner and connecting rod wear to each other. **Follow the manual for your
-engine**: these are the published procedures for three of them.
+engine**: these are the published procedures for some of them.
 
 ![Break-in](images/break-in.svg)
 
@@ -28,6 +28,16 @@ Tamiya's figures are for its Rev-Top Super 30 fuel. The needle clicks **8 times 
 7. Make final adjustments one or two clicks at a time while driving.
 
 Do not pull the recoil starter beyond **40 cm**, and never turn the engine backwards: both damage it.
+
+## O.S. CV and CV-R
+
+Start at **2 turns** open. Close the needle **30°** after each full tank, several times over. Full steps are
+in the [CV and CV-R guide](engines/os-cv.md#break-in).
+
+## OPS VR-15S
+
+Start at **2½ turns** open. Close the needle **1/8 turn** after each tank, four or five times. See
+[OPS](engines/ops.md#vr-15s-tamiya-tgx).
 
 ## O.S. MAX-12TG Ver.3
 

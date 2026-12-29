@@ -1,4 +1,6 @@
-# O.S. Engine Parts Lists
+# Other O.S. Engine Parts Lists
+
+**For the CV and CV-R range, see the [CV parts lists](os-cv-parts.md).**
 
 Part numbers for 15 O.S. engines, taken from the O.S. parts list or manual linked under each heading.
 Those O.S. pages and manuals are also where to find the **official exploded views**.

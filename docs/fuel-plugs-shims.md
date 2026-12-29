@@ -30,7 +30,10 @@ and need a matching head. They do not use a washer. Standard plugs (No.8, A3, A5
 
 | Engine | Supplied | Other plugs O.S. recommends |
 |---|---|---|
-| 12CV | A3 | A5, No.8 |
+| 12CV, 15CV and X versions | A3 | A5, No.8 |
+| 12CV-R, 15CV-R and RX versions | No.8 | A5, A3 |
+| 12CV-R(P)-T | P6 (turbo) | P7 (turbo) |
+| 18CV-R and RX | No.8 | A5, R5 |
 | 12TG Ver.3 | P4 | See manual |
 | 18TZ series | P3 | P6 |
 | 21RG | No.8 | A3, A5 |
@@ -38,7 +41,8 @@ and need a matching head. They do not use a washer. Standard plugs (No.8, A3, A5
 | 21TM | LC3 | See manual |
 | 21XZ-B | P3 | P4, P5 |
 
-O.S. describes the **P3 as a hot type**. O.S. now sells the former A5 as **No.10**.
+O.S. describes the **P3 as a hot type**. O.S. now sells the former A3 as **No.6** and the former A5
+as **No.10**.
 
 ### Hotter or colder?
 
@@ -73,6 +77,9 @@ O.S. fits the 18TZ with **0.1 mm and 0.2 mm** gaskets and advises:
 |---|---|
 | Early break-in when plugs fail, or high-nitro fuel | Run as supplied, or remove the 0.1 mm gasket |
 | Low-nitro fuel | Try removing the 0.2 mm gasket |
+
+The 12CV-R(P)-T and 18CV-R use the same two gaskets. See the
+[CV head gasket advice](engines/os-cv.md#head-gaskets), including an error in one manual.
 
 General practice for other engines:
 

@@ -23,10 +23,12 @@ and parts lists for **Tamiya**, **OPS** and **O.S.** engines.
 |---|---|
 | [Tamiya](docs/engines/tamiya.md) | FS-12LT, FS-15LT, FS-18SR and related engines |
 | [OPS](docs/engines/ops.md) | 12 SE, Pro Roar, 15 Speed, 3.5 (.21) Speed, and the Tamiya TGX link |
-| [O.S. .12](docs/engines/os-12.md) | 12CV, 12TG, Speed T1204 and T1205 |
-| [O.S. .15 and .18](docs/engines/os-15-18.md) | 15CV-X, 18TZ, 18TM, 18CV-RX |
+| **[O.S. CV and CV-R](docs/engines/os-cv.md)** | **The main O.S. guide:** 12CV, 15CV and 18CV, with all CV-X, CV-R, CV-RX and CV-R(P) versions |
+| [O.S. CV parts lists](docs/parts/os-cv-parts.md) | Part numbers for 15 CV and CV-R versions, and their carburettors |
+| [Other O.S. .12](docs/engines/os-12.md) | 12TG, Speed T1204 and T1205 |
+| [Other O.S. .15 and .18](docs/engines/os-15-18.md) | 18TZ, 18TM |
 | [O.S. .21](docs/engines/os-21.md) | 21RG, 21VG, 21TM, 21XZ-B, B21, R21 and Speed models |
-| [O.S. parts lists](docs/parts/os-parts.md) | Part numbers for 15 O.S. engines |
+| [Other O.S. parts lists](docs/parts/os-parts.md) | Part numbers for 15 more O.S. engines |
 
 ## Factory starting points
 
@@ -35,7 +37,10 @@ Turns are **open (anticlockwise) from gently closed**. Closing a needle too hard
 | Engine | High-speed needle | Plug supplied or specified |
 |---|---|---|
 | Tamiya FS-15LT | 3½ | Tamiya 41003 |
-| O.S. 12CV | 2 | A3 |
+| **O.S. 12CV, 15CV and X versions** | **2** | A3 |
+| **O.S. 12CV-R, 15CV-R, 18CV-R and RX versions** | **2** | No.8 |
+| O.S. 12CV-R(P)-T | 2 | P6 (turbo) |
+| OPS VR-15S (Tamiya TGX) | 2½ | See the kit manual |
 | O.S. 12TG Ver.3 | 2½ | P4 (turbo) |
 | O.S. 18TZ | 2 | P3 (turbo) |
 | O.S. 21RG | 3 | No.8 |
@@ -43,8 +48,11 @@ Turns are **open (anticlockwise) from gently closed**. Closing a needle too hard
 | O.S. 21XZ-B | 3¼ | P3 (turbo) |
 | O.S. Speed B21 Adam Drake | 3 | P3 Gold (turbo) |
 
-There is no confirmed factory setting here for OPS engines or for the Tamiya FS-12LT and FS-18SR.
-Their pages say so and give a cautious general starting point.
+The CV range also needs its mixture control set, and the figure depends on the carburettor: see
+[CV factory settings](docs/engines/os-cv.md#factory-settings).
+
+There is no confirmed factory setting here for other OPS engines or for the Tamiya FS-12LT and FS-18SR.
+Their pages say so.
 
 ## Safety
 

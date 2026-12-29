@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Helvetica,Arial,sans-serif" role="img"><title>O.S. CV and CV-R: factory starting settings</title><desc>Needle valve 2 turns open, with mixture control and idle gap for the rotary and slide carburettors</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="900" height="500" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">O.S. CV and CV-R: factory starting settings</text>
+<rect x="24" y="52" width="852" height="44" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="450" y="80" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">All versions: needle valve 2 turns open from gently closed</text>
+<rect x="24" y="110" width="416" height="304" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="232" y="136" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">Rotary carburettor</text>
+<text x="232" y="155" font-size="13" fill="#475569" text-anchor="middle" font-weight="400">10E-R and 11J: a lever turns a rotor</text>
+<circle cx="129" cy="238" r="52" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<circle cx="129" cy="238" r="40" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<path d="M103 245 Q129 223 155 229 Q129 251 103 245z" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/>
+<text x="129" y="312" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Idle gap</text>
+<text x="129" y="331" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">about 1.0 mm</text>
+<rect x="259" y="178" width="100" height="52" rx="4" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<rect x="265" y="193" width="94" height="22" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="295" y="195" width="64" height="18" rx="2" fill="#fbbf24" stroke="#334155" stroke-width="1.5"/>
+<line x1="359" y1="172" x2="359" y2="236" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="371" y="209" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">1. Flush</text>
+<rect x="259" y="244" width="100" height="52" rx="4" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<rect x="265" y="259" width="94" height="22" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="281" y="261" width="64" height="18" rx="2" fill="#fbbf24" stroke="#334155" stroke-width="1.5"/>
+<line x1="359" y1="238" x2="359" y2="302" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="371" y="275" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">2. Screw in</text>
+<text x="324" y="331" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Mixture control</text>
+<text x="232" y="366" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">Flush, then in 1/2 turn</text>
+<text x="232" y="392" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">10E-R (.12, .15) and 11J (.18)</text>
+<rect x="460" y="110" width="416" height="304" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="668" y="136" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">Slide carburettor</text>
+<text x="668" y="155" font-size="13" fill="#475569" text-anchor="middle" font-weight="400">10C and 11G: a ball link pulls a slide</text>
+<circle cx="565" cy="238" r="52" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<circle cx="565" cy="238" r="40" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<path d="M529 221 A40 40 0 0 0 529 255 Q537 238 529 221z" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/>
+<text x="565" y="312" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Idle gap</text>
+<text x="565" y="331" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">0.3 to 0.5 mm</text>
+<rect x="695" y="178" width="100" height="52" rx="4" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<rect x="701" y="193" width="94" height="22" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="731" y="195" width="64" height="18" rx="2" fill="#4ade80" stroke="#334155" stroke-width="1.5"/>
+<line x1="795" y1="172" x2="795" y2="236" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="807" y="209" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">1. Flush</text>
+<rect x="695" y="244" width="100" height="52" rx="4" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<rect x="701" y="259" width="94" height="22" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="705" y="261" width="64" height="18" rx="2" fill="#4ade80" stroke="#334155" stroke-width="1.5"/>
+<line x1="795" y1="238" x2="795" y2="302" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="807" y="275" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">2. Screw in</text>
+<text x="760" y="331" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Mixture control</text>
+<text x="668" y="366" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">10C (.12, .15): flush, then in 2 1/2 turns</text>
+<text x="668" y="392" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">11G (.18): flush, then in 1 1/2 turns</text>
+<text x="450" y="470" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="700">Clockwise = in = leaner.  Then tune while driving: needle 30 degrees at a time, mixture control 45 to 90 degrees.</text>
+<text x="450" y="489" font-size="12" fill="#475569" text-anchor="middle" font-weight="400">Simplified drawing, not to scale.</text>
+</svg>

@@ -7,8 +7,8 @@ then left to start **Picco Micromotori**.
 The 3.5 cc (.21) Speed arrived in 1977. Model Engine World says most were set up for cars and that it
 quickly became the choice of serious racers.
 
-**Tamiya link:** Tamiya's first TGX touring car kit, 44002, was sold with an **OPS VR-15S** engine. No
-specifications or settings for the VR-15S were found.
+**Tamiya link:** Tamiya's first TGX touring car kit, 44002, was sold with an **OPS VR-15S** engine. Its
+[factory settings](#vr-15s-tamiya-tgx) are below.
 
 ## Engine details
 
@@ -44,9 +44,29 @@ will overheat in a car, so budget for a proper air-cooled head.
 **Crankshafts:** the 12 SE came with either an SG or a standard crankshaft, and the Pro Roar has an SG
 type. Match the flywheel and clutch to yours. The 3.5 Speed crankshaft thread is ¼-28 UNF.
 
-## Tuning
+## VR-15S (Tamiya TGX)
 
-**No original OPS car manual or factory needle setting was found.** This is a cautious general method,
+From Tamiya's 44002 manual, for its Rev-Top Regular fuel:
+
+| Setting | Tamiya figure |
+|---|---|
+| Full-speed needle | **2½ turns** open |
+| Idle needle | **7 turns** open, set with the throttle closed |
+| Idle gap | About 1 mm. Clockwise raises the idle |
+| Break-in | Close the full-speed needle 1/8 turn after each tank, 4 or 5 times |
+| Too rich: dull and slow | Close 1/8 turn |
+| Too lean: rough at full throttle | Open ¼ turn |
+| Overheated | Stop, let it cool, then **open** 1/8 turn |
+
+- Tamiya warns that fuel with under **20% castor oil** damages this engine.
+- **Error in the manual:** the English text says to close the needle after overheating. The Japanese text
+  says to open it, which is right: closing it makes the engine hotter.
+- No specifications for the VR-15S were found. More in the
+  [tamiya-tgx](https://github.com/drak42/tamiya-tgx) guides.
+
+## Tuning other OPS engines
+
+**No factory needle setting was found for the other OPS engines.** This is a cautious general method,
 not OPS data:
 
 1. Strip, clean and inspect the engine first. Replace hardened O-rings and fuel tube.
@@ -79,6 +99,7 @@ corrected this with a bronze bush. Check which rod yours has before running it h
 
 - Model Engine World: [OPS engines](https://www.model-engine-world.co.uk/ops.htm), [company history](https://www.model-engine-world.co.uk/ops-company-history.htm) and [timeline](https://www.model-engine-world.co.uk/ops-engine-development-timeline.htm)
 - [TamiyaBase: 44002 TGX-Mk.1 TS](https://tamiyabase.com/tamiya-models/44002): OPS VR-15S engine
-- Tuning and parts advice: general practice
+- [Tamiya 44002 TGX-Mk.1 TS manual](https://www.rcscrapyard.net/manuals/tamiya/tamiya-44002-tgx-mk1-ts-manual.htm): VR-15S settings
+- Other tuning and parts advice: general practice
 
 **Have an OPS manual or parts sheet?** Add its details here: this is the biggest gap in these guides.

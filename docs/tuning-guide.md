@@ -31,12 +31,13 @@ low-speed adjustment differs, so follow the manual.
 
 ### Finding the standard position again
 
-On many O.S. slide carburettors:
+For the O.S. CV and CV-R range, use the [CV factory settings](engines/os-cv.md#factory-settings). On many
+other O.S. slide carburettors:
 
 - **Metering needle:** slotted head flush with the ball link body.
 - **Throttle gap at idle:** about 0.5 mm. O.S. suggests about 1 mm for the first start.
-- **Mixture control valve:** turned in from flush by 2½ turns on the 12CV, 1 turn on the 21RG and
-  ½ turn on the 21TM.
+- **Mixture control valve:** turned in from flush by 1 turn on the 21RG and ½ turn on the 21TM. On the
+  CV range it is ½, 1½ or 2½ turns, depending on the carburettor.
 
 ## Before you touch a needle
 
@@ -57,7 +58,8 @@ On many O.S. slide carburettors:
 2. Close the needle valve **15°** and repeat.
 3. Continue until speed stops improving.
 4. If smoke fades and the car slows, it is **too lean**. Slow down and stop at once, then open the
-   needle. O.S. says 15° for the 12TG and 30–45° for the Speed B21.
+   needle. O.S. says 15° for the 12TG, 30° for the CV range and 30–45° for the
+   Speed B21.
 
 ### 2. Low speed
 
